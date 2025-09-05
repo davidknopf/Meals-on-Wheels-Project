@@ -1,0 +1,7 @@
+in order to run MealsOnWheels.py we used VS Code launcher, with nessasary libraries tkinter, matplot, and numpy 
+
+otherwise make sure MealsOnWheels.py and mow_logo are both in a folder named ProjectionProject.
+
+if you have any questions feel free to contact us:
+smcrowley8@gmail.com
+davidknopfsemail@gmail.com
